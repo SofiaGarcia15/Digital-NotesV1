@@ -1,0 +1,8 @@
+{
+  "name": "Digital Notes 2026",
+  "description": "Una aplicación web interactiva para crear, organizar y personalizar tus notas y cuadernos digitales con hermosos temas florales y plantillas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
